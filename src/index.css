@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ html{
+  font-family:Bebas Neue ,sans-serif;
+letter-spacing: 2px;}
+:root{
+  --primary: rgb(15, 14, 14);
+    --secondary:#555D50;
+    --border:#7c807b;
+--title:rgb(244 244 245);
+--subtitle: rgb(161 161 170);
+--bgnav:rgb(39, 39, 42);
+
+}
+*{
+  padding: 0;
+  margin:0;
+  box-sizing: border-box;
+}
+

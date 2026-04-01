@@ -1,0 +1,9 @@
+.photo img {
+  width: 150px;
+  border: 1px solid orange;
+  padding: 11px;
+}
+.para {
+  width: 80%;
+  text-align: center;
+}

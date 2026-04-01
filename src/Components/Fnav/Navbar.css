@@ -1,0 +1,38 @@
+.flex {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 2.4rem;
+  margin-top: 1.2rem;
+
+  text-decoration: none;
+}
+.border {
+  border: 1px solid red;
+}
+.list {
+  display: flex;
+  margin: 10px;
+  background-color: var(--bgnav);
+  border-radius: 25px;
+  list-style: none;
+}
+
+header.flex .menu .list li {
+  padding: 10px;
+}
+header.flex .menu .list {
+  text-decoration: none;
+}
+a {
+  text-decoration: none;
+}
+a:hover {
+  background-color: var(--secondary);
+  border-radius: 25px;
+  padding: 10px;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
