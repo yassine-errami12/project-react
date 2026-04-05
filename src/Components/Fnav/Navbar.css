@@ -36,3 +36,6 @@ a:hover {
   justify-content: center;
   align-items: center;
 }
+.flex{
+  background-color: var(--title);
+}

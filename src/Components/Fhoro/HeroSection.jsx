@@ -9,7 +9,7 @@ export default function HeroSection() {
 
 
   return (
-    <horo>
+    <div>
       <div className='left border flex'>
       <div className='photo'>
       <img src="1.png" alt="" />
@@ -22,6 +22,6 @@ export default function HeroSection() {
     <h2>{change}</h2>
     </div>
     </div>
-    </horo>
+    </div>
   )
 }
